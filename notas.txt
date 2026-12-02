@@ -1,2 +1,6 @@
 Linha 1
+<<<<<<< HEAD
 Linha 2 - Branch Teste1
+=======
+Linha 3 - Branch Teste2
+>>>>>>> teste2
